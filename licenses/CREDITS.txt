@@ -1,0 +1,16 @@
+Ripe Run - asset library (raw source files for everything the game ships)
+
+Third-party (all redistributable, AI use allowed):
+  Poly Haven ............ CC0 1.0 ........ see CREDITS_PolyHaven.txt (Models/PolyHaven, Textures/PolyHaven)
+  Quaternius ............ CC0 1.0 ........ Universal Animation Library, Universal Base Characters (male head),
+                                           Modular Character Outfits (Male Peasant). https://quaternius.com
+                                           Licence text: Models/Quaternius/*/License.txt
+  Fredoka (font) ........ SIL OFL 1.1 .... The Fredoka Project Authors. https://fonts.google.com/specimen/Fredoka
+                                           Licence text: Fonts/Fredoka/OFL.txt
+
+Original work (generated for this project, CC0):
+  Models/Generated/RipeRun ..... islands, fruit, gulls, ice, markers, signs, planks, bandana (Scripts/generate_meshes.py, layout.py)
+  Textures/Generated/RipeRun ... water normal, masks, sign glyphs, VFX sprites, HUD icons (Scripts/generate_textures.py)
+  Audio/Generated/RipeRun ...... every sound effect, the music loop and the sea ambience (Scripts/generate_audio.py)
+
+No Fab, Epic sample/template content, Megascans, Paragon, Mixamo or marketplace packs are used.

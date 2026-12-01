@@ -1,0 +1,29 @@
+Poly Haven assets used by Ripe Run. All are CC0 1.0 (public domain): https://polyhaven.com/license
+AI use: allowed (CC0, no restrictions). Raw files are in Textures/PolyHaven and Models/PolyHaven.
+
+coast_sand_01            texture set 1K (diffuse, normal DX, ARM)     https://polyhaven.com/a/coast_sand_01
+damp_beach_sand          texture set 1K (diffuse, normal DX, ARM)     https://polyhaven.com/a/damp_beach_sand
+coast_land_rocks_01      texture set 1K (diffuse, normal DX, ARM)     https://polyhaven.com/a/coast_land_rocks_01
+weathered_planks         texture set 1K (diffuse, normal DX, ARM)     https://polyhaven.com/a/weathered_planks
+island_tree_02           model glTF 1K                                https://polyhaven.com/a/island_tree_02
+treasure_chest           model glTF 1K                                https://polyhaven.com/a/treasure_chest
+wicker_basket_01         model glTF 1K                                https://polyhaven.com/a/wicker_basket_01
+wooden_crate_01          model glTF 1K                                https://polyhaven.com/a/wooden_crate_01
+coast_land_rocks_03      model glTF 1K                                https://polyhaven.com/a/coast_land_rocks_03
+coastal_cliff_02         model glTF 1K                                https://polyhaven.com/a/coastal_cliff_02
+sand_rocks_small_01      model glTF 1K                                https://polyhaven.com/a/sand_rocks_small_01
+grass_bermuda_01         model glTF 1K                                https://polyhaven.com/a/grass_bermuda_01
+fern_02                  model glTF 1K                                https://polyhaven.com/a/fern_02
+anthurium_botany_01      model glTF 1K                                https://polyhaven.com/a/anthurium_botany_01
+calathea_orbifolia_01    model glTF 1K                                https://polyhaven.com/a/calathea_orbifolia_01
+pachira_aquatica_01      model glTF 1K                                https://polyhaven.com/a/pachira_aquatica_01
+shrub_02                 model glTF 1K                                https://polyhaven.com/a/shrub_02
+wooden_barrels_01        model glTF 1K                                https://polyhaven.com/a/wooden_barrels_01
+wine_barrel_01           model glTF 1K                                https://polyhaven.com/a/wine_barrel_01
+lambis_shell             model glTF 1K                                https://polyhaven.com/a/lambis_shell
+dead_tree_trunk          model glTF 1K                                https://polyhaven.com/a/dead_tree_trunk
+food_pomegranate_01      model glTF 1K (Spring fruit)                 https://polyhaven.com/a/food_pomegranate_01
+food_lime_01             model glTF 1K (Wing fruit)                   https://polyhaven.com/a/food_lime_01
+food_lychee_01           model glTF 1K (Frost fruit)                  https://polyhaven.com/a/food_lychee_01
+food_avocado_01          model glTF 1K (Iron fruit)                   https://polyhaven.com/a/food_avocado_01
+lemon                    model glTF 1K (Golden fruit)                 https://polyhaven.com/a/lemon
